@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import "./files.css";
 
 export const metadata: Metadata = {
   title: "Files",
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
 export default function FilesLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
-      <body style={{ margin: 0 }}>{children}</body>
+      <body>{children}</body>
     </html>
   );
 }

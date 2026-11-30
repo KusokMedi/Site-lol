@@ -62,6 +62,7 @@ export default [
         URLSearchParams: "readonly",
         HTMLElement: "readonly",
         HTMLDivElement: "readonly",
+        HTMLInputElement: "readonly",
         HTMLCanvasElement: "readonly",
         HTMLAnchorElement: "readonly",
         HTMLMetaElement: "readonly",
