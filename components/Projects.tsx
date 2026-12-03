@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FolderKanban, Gamepad2, Download, MessageCircle, Github, Send, ArrowUpRight } from "lucide-react";
+import { FolderKanban, Gamepad2, Download, Compass, Github, Send, Globe, ArrowUpRight } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 import SectionBadge from "./SectionBadge";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -13,12 +13,13 @@ import { projectEntries } from "@/lib/content";
 const iconsByKey: Record<string, React.ElementType> = {
   ksnake: Gamepad2,
   savebot: Download,
-  anonspeak: MessageCircle,
+  waymark: Compass,
 };
 
 const linkIconsByLinkKey: Record<string, React.ElementType> = {
   "project.link.github": Github,
   "project.link.telegram": Send,
+  "project.link.website": Globe,
 };
 
 const headerGradients: Record<
@@ -35,10 +36,10 @@ const headerGradients: Record<
     to: "rgba(30,64,175,0.04)",
     blur: "rgba(14,165,233,0.08)",
   },
-  anonspeak: {
-    from: "rgba(139,92,246,0.08)",
-    to: "rgba(109,40,217,0.04)",
-    blur: "rgba(139,92,246,0.08)",
+  waymark: {
+    from: "rgba(16,185,129,0.08)",
+    to: "rgba(6,95,70,0.04)",
+    blur: "rgba(16,185,129,0.08)",
   },
 };
 

@@ -30,7 +30,7 @@ export type ProjectEntry = {
 export const projectEntries: ProjectEntry[] = [
   {
     key: "ksnake",
-    tech: ["C++", "SDL2", "CMake", "nlohmann/json"],
+    tech: ["C++", "SDL2", "CMake"],
     href: env("NEXT_PUBLIC_K_SNAKE_URL"),
     linkKey: "project.link.github",
   },
@@ -41,10 +41,10 @@ export const projectEntries: ProjectEntry[] = [
     linkKey: "project.link.telegram",
   },
   {
-    key: "anonspeak",
-    tech: ["Python", "aiogram", "SQLite"],
-    href: env("NEXT_PUBLIC_ANON_SPEAK_URL"),
-    linkKey: "project.link.telegram",
+    key: "waymark",
+    tech: ["Kotlin", "Jetpack Compose", "Room", "WorkManager"],
+    href: env("NEXT_PUBLIC_WAYMARK_URL"),
+    linkKey: "project.link.website",
   },
 ];
 
