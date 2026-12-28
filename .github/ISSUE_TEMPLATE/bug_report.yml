@@ -18,7 +18,7 @@ body:
     id: url
     attributes:
       label: Page URL
-      placeholder: "https://kusokmedi.lat/..."
+      placeholder: "https://kusokmedi.com/..."
   - type: textarea
     id: description
     attributes:

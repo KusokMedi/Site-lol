@@ -1,5 +1,5 @@
 const FALLBACKS = {
-  NEXT_PUBLIC_SITE_URL: "https://kusokmedi.lat",
+  NEXT_PUBLIC_SITE_URL: "https://kusokmedi.com",
   NEXT_PUBLIC_GITHUB_URL: "https://github.com/kusokmedi",
   NEXT_PUBLIC_GITHUB_ORG_URL: "https://github.com/kusokmedillc",
   NEXT_PUBLIC_K_SNAKE_URL: "https://github.com/KusokMedi/KSnake",

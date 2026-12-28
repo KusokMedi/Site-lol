@@ -157,12 +157,12 @@ export function FilesDirectory({
 
       <header className="topbar">
         <div className="topbar-inner">
-          <Link className="brand" href="/files/" aria-label="kusokmedi.lat/files — directory">
+          <Link className="brand" href="/files/" aria-label="kusokmedi.com/files — directory">
             <span className="brand-mark" aria-hidden="true">
               <Icon name="brand" />
             </span>
             <span>
-              kusokmedi.lat<span className="brand-section">/files</span>
+              kusokmedi.com<span className="brand-section">/files</span>
             </span>
           </Link>
           <Link className="back-link" href="/">
